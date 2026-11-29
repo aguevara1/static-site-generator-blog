@@ -221,9 +221,6 @@
     }
 
 
-
-
-
     let currentUnsavedWork = {
       input: "",
       output: ""
@@ -281,7 +278,7 @@ function saveWork() {
 
   // Save to local storage
   const savedWork = JSON.parse(
-    localStorage.getItem("jsonFormatterSavedWork") || "[]"
+    localStorage.getItem("yamlHelperSavedWork") || "[]"
   );
 
   // Trimming Input and Output for Saved entry
@@ -313,7 +310,7 @@ function saveWork() {
   }
 
   localStorage.setItem(
-    "jsonFormatterSavedWork",
+    "yamlHelperSavedWork",
     JSON.stringify(savedWork)
   );
 
@@ -321,12 +318,11 @@ function saveWork() {
 }
 
 
-
 function loadSavedWork() {
 
       // Get existing saved work
       const savedWork = JSON.parse(
-      localStorage.getItem("jsonFormatterSavedWork") || "[]"
+      localStorage.getItem("yamlHelperSavedWork") || "[]"
       );
 
       // Get the saved work list from the HTML
@@ -409,7 +405,7 @@ function loadSavedWork() {
        }
 
            localStorage.setItem(
-             "jsonFormatterSavedWork",
+             "yamlHelperSavedWork",
               JSON.stringify(savedWork)
            );
 
